@@ -1,0 +1,1425 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fyzioterapie v Hradci Králové – Fyzioterapie Remeš</title>
+<meta name="description" content="Fyzioterapie Remeš, Gočárova třída 1520, Hradec Králové. Bolesti zad a krční páteře, rehabilitace kolen a ramen po úrazech a operacích, sportovní fyzioterapie, kineziotaping, cvičení pro těhotné a po porodu. Na poukaz VZP, ČPZP a OZP i pro samoplátce. Objednání online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#14202E;
+  --muted:#4A5563;
+  --blue:#1D5FD1;
+  --blue-d:#164BA8;
+  --sky:#E3EDFB;
+  --mist:#F3F6FA;
+  --line:#D6DDE6;
+  --wrap:1240px;
+  --pad:clamp(20px,5vw,56px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:auto}
+body{margin:0;font-family:"Archivo",system-ui,sans-serif;font-size:17px;line-height:1.55;color:var(--ink);background:#fff;accent-color:var(--blue)}
+::selection{background:var(--blue);color:#fff}
+img{display:block;max-width:100%}
+h1,h2,h3{margin:0;font-weight:600;font-stretch:112%;line-height:1.15;letter-spacing:-0.01em;text-wrap:balance}
+h1{font-size:clamp(2.1rem,1rem + 2.9vw,3.4rem)}
+h2{font-size:clamp(1.6rem,1rem + 1.5vw,2.2rem)}
+h3{font-size:1.25rem;line-height:1.25}
+p{margin:0;text-wrap:pretty}
+p + p{margin-top:.9em}
+a{color:var(--blue);text-underline-offset:.18em;text-decoration-thickness:1px;transition:color .18s ease}
+a:hover{color:var(--blue-d)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+[tabindex="-1"]:focus{outline:none}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:var(--pad)}
+.muted{color:var(--muted)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:.7em 1em;z-index:100}
+.skip:hover,.skip:focus{color:#fff}
+.skip:focus{left:8px;top:8px}
+.num{font-variant-numeric:tabular-nums}
+
+/* photo frames */
+.frame{position:relative;overflow:hidden;background:var(--mist);aspect-ratio:4/3;margin:0}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.frame.tall{aspect-ratio:3/4}
+.ph{filter:saturate(.9) contrast(1.02)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:48px;padding:.7em 1.35em;border:2px solid var(--blue);border-radius:4px;background:var(--blue);color:#fff;font:inherit;font-weight:600;text-decoration:none;cursor:pointer;transition:background-color .18s ease,border-color .18s ease,color .18s ease}
+.btn:hover{background:var(--blue-d);border-color:var(--blue-d);color:#fff}
+.btn-white{background:#fff;border-color:#fff;color:var(--blue)}
+.btn-white:hover{background:var(--sky);border-color:var(--sky);color:var(--blue-d)}
+
+/* top bar + header */
+.topbar{background:var(--ink);color:#fff;font-size:.95rem}
+.topbar .wrap{display:flex;gap:.4rem 1rem;justify-content:center;align-items:center;min-height:40px;text-align:center;flex-wrap:wrap;padding-block:.5rem}
+.topbar a{color:#fff;font-weight:600}
+.topbar a:hover{color:var(--sky)}
+.tb-short{display:none}
+.site-header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.site-header .wrap{display:flex;align-items:center;gap:1.5rem;min-height:76px}
+.logo{display:flex;align-items:center;gap:.6rem;text-decoration:none;color:var(--ink);margin-right:auto;min-height:44px}
+.logo svg{width:30px;height:30px;flex:none}
+.logo span{font-stretch:112%;font-size:1.15rem;line-height:1.1;font-weight:400}
+.logo b{font-weight:700}
+.main-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:.25rem}
+.main-nav a{display:flex;align-items:center;min-height:44px;padding:0 .8rem;color:var(--ink);text-decoration:none;font-weight:500;border-bottom:2px solid transparent;transition:border-color .18s ease,color .18s ease}
+.main-nav a:hover{color:var(--blue)}
+.main-nav a[aria-current="page"]{border-bottom-color:var(--blue);color:var(--blue)}
+.head-phone{display:flex;align-items:center;gap:.4rem;color:var(--ink);text-decoration:none;font-weight:600;min-height:44px;white-space:nowrap}
+.head-phone svg{width:18px;height:18px;color:var(--blue)}
+.head-cta{min-height:44px;padding:.5em 1.1em;white-space:nowrap;flex:none}
+.menu-btn{display:none;align-items:center;gap:.5rem;min-height:44px;min-width:44px;justify-content:center;padding:0 .6rem;background:none;border:0;font:inherit;font-weight:600;color:var(--ink);cursor:pointer;flex:none}
+.menu-btn svg{width:24px;height:24px}
+
+/* pages */
+html.js .page:not(.is-active){display:none}
+section{scroll-margin-top:90px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--sky)}
+.hero-text{align-self:center;padding:clamp(48px,7vw,104px) var(--pad);padding-left:max(var(--pad),calc((100% - var(--wrap)) / 2 + var(--pad)))}
+.hero-text h1{color:var(--ink);max-width:13ch}
+.hero-lead{font-size:1.15rem;margin-top:1.3rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.4rem;margin-top:2rem}
+.hero-actions .call{font-weight:600;color:var(--ink);display:inline-flex;align-items:center;min-height:44px}
+.hero-note{margin-top:1.8rem;font-size:.95rem;color:var(--muted);max-width:32rem}
+.hero-img{min-height:520px;position:relative;overflow:hidden;background:var(--mist)}
+.hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* facts */
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem 3rem;padding-block:44px 52px;border-bottom:1px solid var(--line)}
+.facts h2{font-size:1.15rem;margin-bottom:.6rem}
+.facts p{font-size:1rem}
+.hours{border-collapse:collapse;font-variant-numeric:tabular-nums}
+.hours th{text-align:left;font-weight:400;padding:.15rem 1.4rem .15rem 0}
+.hours td{font-weight:600;padding:.15rem 0}
+
+/* services list on home */
+.home-svc{padding-block:clamp(64px,8vw,112px) clamp(56px,7vw,96px)}
+.home-svc-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,72px);align-items:stretch;margin-top:2rem}
+.svc-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.svc-list a{display:grid;grid-template-columns:1fr auto;gap:.2rem 1rem;align-items:center;padding:1.15rem .9rem 1.15rem 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);transition:background-color .18s ease,padding-left .18s ease}
+.svc-list a:hover{background:var(--mist);padding-left:.9rem}
+.svc-list strong{font-size:1.2rem;font-weight:600;font-stretch:108%;color:var(--ink)}
+.svc-list span{grid-column:1;color:var(--muted);font-size:1rem}
+.svc-list svg{grid-column:2;grid-row:1 / span 2;width:22px;height:22px;color:var(--blue)}
+.home-svc .frame{aspect-ratio:auto;height:100%;min-height:360px}
+.after-list{margin-top:1.6rem}
+.after-list a{display:inline-flex;align-items:center;min-height:44px}
+
+/* blue block */
+.blue-block{background:var(--blue);color:#fff}
+.blue-block .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);padding-block:clamp(64px,8vw,104px)}
+.blue-block h2{color:#fff;margin-bottom:1.4rem}
+.blue-block a:not(.btn){color:#fff}
+.blue-block a:not(.btn):hover{color:var(--sky)}
+.bring{list-style:none;margin:0;padding:0;border-top:1px solid rgba(255,255,255,.35)}
+.bring li{padding:.85rem 0 .85rem 1.6rem;border-bottom:1px solid rgba(255,255,255,.35);position:relative}
+.bring li::before{content:"";position:absolute;left:0;top:1.3rem;width:10px;height:10px;background:#fff}
+.bring small{display:block;font-size:.95rem;opacity:.92}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2.4rem 1fr;gap:.2rem .9rem;padding-bottom:1.3rem}
+.steps li::before{content:counter(s);grid-row:1 / span 2;width:2.2rem;height:2.2rem;border:2px solid #fff;border-radius:50%;display:grid;place-items:center;font-weight:700;font-variant-numeric:tabular-nums}
+.steps strong{font-weight:600;font-size:1.1rem}
+.blue-block .btn{margin-top:.6rem}
+.blue-block .tel-line{margin-top:1.2rem}
+
+/* team + prices on home */
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);padding-block:clamp(64px,8vw,112px);border-bottom:1px solid var(--line)}
+.split:last-child{border-bottom:0}
+.split h2{margin-bottom:1rem}
+.split > div:first-child p{max-width:30rem}
+.split .more{margin-top:1.2rem}
+.split .more a{display:inline-flex;align-items:center;min-height:44px}
+.people{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;align-content:start}
+.people .person{border-top:3px solid var(--ink);padding-top:1rem}
+.people h3{font-size:1.5rem}
+.people p{color:var(--muted);margin-top:.3rem}
+.price-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.price-table th,.price-table td{text-align:left;padding:1rem .5rem 1rem 0;border-bottom:1px solid var(--line);vertical-align:top}
+.price-table thead th{font-size:.95rem;color:var(--muted);font-weight:500;padding-top:0}
+.price-table td.p{text-align:right;font-weight:600;white-space:nowrap;padding-right:0}
+.price-table th[scope="row"]{font-weight:600}
+.price-table th[scope="row"] small{display:block;font-weight:400;color:var(--muted);font-size:.95rem}
+
+/* subpage header */
+.page-head{background:var(--sky)}
+.page-head .wrap{padding-block:clamp(44px,6vw,80px) clamp(40px,5vw,64px)}
+.page-head p{font-size:1.15rem;margin-top:1rem;max-width:40rem}
+.jump{display:flex;flex-wrap:wrap;gap:.25rem 1.4rem;margin:1.4rem 0 0;padding:0;list-style:none}
+.jump a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+
+/* services page */
+.svc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center;padding-block:clamp(56px,7vw,96px);border-bottom:1px solid var(--line)}
+.svc:last-child{border-bottom:0}
+.svc:nth-of-type(even) .svc-media{order:-1}
+.svc h2{margin-bottom:1rem}
+.svc ul{margin:1.1rem 0 0;padding-left:1.2rem}
+.svc li{margin-bottom:.3rem}
+.svc li::marker{color:var(--blue)}
+.svc .svc-link{display:inline-flex;align-items:center;min-height:44px;margin-top:1rem;font-weight:600}
+.svc-media.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.svc-text{max-width:36rem}
+
+/* generic content */
+.section{padding-block:clamp(56px,7vw,96px)}
+.section + .section{padding-top:0}
+.cols-2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px)}
+.prose{max-width:42rem}
+.prose h2{margin:2.6rem 0 .9rem}
+.prose h2:first-child{margin-top:0}
+.prose h3{margin:1.8rem 0 .5rem}
+.prose ul{padding-left:1.2rem}
+.prose li{margin-bottom:.35rem}
+.note{background:var(--mist);padding:1.2rem 1.4rem;margin-top:1.6rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:1rem 1.5rem;align-items:center;margin-top:2rem}
+.cta-row a:not(.btn){display:inline-flex;align-items:center;min-height:44px}
+
+/* placeholders */
+.ph-frame{aspect-ratio:4/5;background:var(--mist);border:1px dashed #8C99A9;display:grid;place-items:center;text-align:center;color:var(--muted);font-size:.95rem;padding:1.5rem}
+.ph-frame.wide{aspect-ratio:16/9}
+.team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.team h2{font-size:1.6rem;margin-top:1.2rem}
+.team .role{color:var(--muted);margin-top:.2rem}
+.team .bio{margin-top:.9rem;color:var(--muted)}
+
+/* forms */
+.form-grid{display:grid;gap:1.4rem}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{font-weight:600;font-size:1.05rem;margin-bottom:.6rem;padding:0}
+label{font-weight:500}
+.field{display:grid;gap:.4rem}
+.field small{color:var(--muted);font-size:.95rem}
+input[type="text"],input[type="tel"],input[type="email"],select,textarea{width:100%;font:inherit;color:var(--ink);background:#fff;border:1.5px solid #8C99A9;border-radius:4px;padding:.7rem .85rem;min-height:48px;transition:border-color .18s ease,box-shadow .18s ease}
+textarea{min-height:120px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(29,95,209,.25)}
+.choices{display:flex;flex-wrap:wrap;gap:.6rem}
+.choice{position:relative}
+.choice input{position:absolute;opacity:0;width:1px;height:1px}
+.choice span{display:inline-flex;align-items:center;min-height:46px;padding:.5rem 1rem;border:1.5px solid #8C99A9;border-radius:4px;cursor:pointer;font-weight:500;transition:background-color .18s ease,border-color .18s ease,color .18s ease}
+.choice input:checked + span{background:var(--blue);border-color:var(--blue);color:#fff}
+.choice input:focus-visible + span{outline:3px solid var(--blue);outline-offset:2px}
+.two-fields{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.price-hint{background:var(--sky);padding:1rem 1.2rem;font-weight:500}
+.form-foot{display:flex;flex-wrap:wrap;gap:.8rem 1.5rem;align-items:center}
+.form-foot a{font-size:.95rem;display:inline-flex;align-items:center;min-height:44px}
+.form-error{color:#B3261E;font-weight:600}
+.thanks{background:var(--sky);padding:1.5rem}
+.thanks h2{font-size:1.4rem;margin-bottom:.5rem}
+.req{color:var(--blue)}
+.aside h2{font-size:1.4rem;margin-bottom:.9rem}
+.aside + .aside{margin-top:2.4rem}
+.aside ul{padding-left:1.2rem;margin:0}
+.aside li{margin-bottom:.45rem}
+.booking{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(32px,6vw,96px);padding-block:clamp(48px,6vw,88px)}
+.booking h2#h-form{font-size:1.4rem;margin-bottom:1.4rem}
+.aside-wrap{border-top:3px solid var(--ink);padding-top:1.4rem;align-self:start;position:sticky;top:100px}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);padding-block:clamp(48px,6vw,88px)}
+.contact-grid h2{font-size:1.4rem;margin-bottom:.6rem}
+.cblock + .cblock{margin-top:2rem}
+.big-link{font-size:1.35rem;font-weight:600;text-decoration:none;color:var(--ink);display:inline-flex;align-items:center;min-height:44px}
+.big-link:hover{color:var(--blue)}
+
+/* footer */
+.site-footer{background:var(--ink);color:#E6EBF1;font-size:.95rem}
+.site-footer a{color:#fff}
+.site-footer a:hover{color:var(--sky)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem 3rem;padding-block:64px 40px}
+.site-footer h2{font-size:1rem;font-stretch:100%;margin-bottom:.7rem;color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li a{display:inline-flex;align-items:center;min-height:36px}
+.site-footer .hours th,.site-footer .hours td{color:#E6EBF1}
+.foot-logo{display:flex;align-items:center;gap:.6rem;font-stretch:112%;font-size:1.15rem;color:#fff;margin-bottom:1rem}
+.foot-logo svg{width:28px;height:28px}
+.foot-op{margin-top:1rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.2);padding-block:1.2rem 1.6rem;display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:space-between;align-items:center}
+
+/* responsive */
+@media (max-width:1080px){
+  .head-phone{display:none}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
+  .menu-btn{display:inline-flex}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:.5rem var(--pad) 1rem}
+  .main-nav a{border-bottom:1px solid var(--line);min-height:52px;padding:0}
+  .main-nav a[aria-current="page"]{border-bottom-color:var(--line)}
+  .hero{grid-template-columns:1fr}
+  .hero-img{min-height:0;aspect-ratio:4/3}
+  .facts{grid-template-columns:1fr 1fr}
+  .home-svc-grid,.blue-block .wrap,.split,.svc,.cols-2,.booking,.contact-grid{grid-template-columns:1fr}
+  .svc:nth-of-type(even) .svc-media{order:0}
+  .home-svc .frame{height:auto;min-height:0;aspect-ratio:16/10}
+  .aside-wrap{position:static}
+}
+@media (max-width:600px){
+  body{font-size:16.5px}
+  .facts,.people,.team,.two-fields{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .site-header .wrap{gap:.6rem;min-height:68px}
+  .head-cta{padding:.45em .85em}
+  .menu-btn{padding:0 .3rem}
+  .menu-btn .lbl{display:none}
+  .logo{gap:.45rem}
+  .logo svg{width:26px;height:26px}
+  .logo span{font-size:1rem}
+  .topbar{font-size:.9rem}
+  .tb-long{display:none}
+  .tb-short{display:inline}
+}
+@media (max-width:360px){
+  .logo span b{display:block}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition-duration:0s !important}
+}
+</style>
+<style>html,body{overflow-x:clip}</style><script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"}}</script>
+<style id="doplnek-3d">
+
+.home-svc .fig{min-height:600px;background:radial-gradient(80% 60% at 50% 45%,#fff 0%,var(--mist) 70%,#e9eef5 100%)}
+.fig-stage{position:absolute;inset:0}
+.fig-stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity .7s ease;touch-action:pan-y;cursor:grab}
+.fig-stage canvas:active{cursor:grabbing}
+.fig.is-ready canvas{opacity:1}
+.fig .fig-fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .7s ease}
+.fig.is-ready .fig-fallback{opacity:0!important;visibility:hidden;pointer-events:none}
+.fig.is-failed .fig-spots,.fig.is-failed .fig-turn,.fig.is-failed .fig-hint,.fig.is-failed canvas{display:none}
+.fig-spots{position:absolute;inset:0;pointer-events:none}
+.fig:not(.is-ready) .fig-spots,.fig:not(.is-ready) .fig-turn,.fig:not(.is-ready) .fig-hint{visibility:hidden}
+.fig-spot{position:absolute;left:0;top:0;width:44px;height:44px;margin:-22px 0 0 -22px;border:0;padding:0;background:transparent;cursor:pointer;pointer-events:auto;display:grid;place-items:center;transition:opacity .25s ease}
+.fig-spot span{width:15px;height:15px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px rgba(29,95,209,.22);transition:transform .2s ease,box-shadow .2s ease}
+.fig-spot:hover span,.fig-spot:focus-visible span{transform:scale(1.35);box-shadow:0 0 0 7px rgba(29,95,209,.25)}
+.fig-spot:focus-visible{outline:none}
+.fig-spot[aria-pressed="true"] span{background:#fff;box-shadow:0 0 0 5px var(--blue)}
+.fig-spot.is-back{opacity:0;pointer-events:none}
+.fig:not(.is-touched) .fig-spot span{animation:fig-pulse 2.4s ease-in-out infinite}
+@keyframes fig-pulse{50%{box-shadow:0 0 0 9px rgba(29,95,209,.08)}}
+.fig-hint{position:absolute;top:18px;left:20px;margin:0;font-weight:600;font-size:1.05rem;color:var(--ink);max-width:12ch;line-height:1.3}
+.fig-turn{position:absolute;top:14px;right:14px;display:flex;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.fig-turn button{font:inherit;font-size:.9rem;min-height:40px;padding:0 12px;border:0;background:transparent;color:var(--ink);cursor:pointer;transition:background-color .18s ease}
+.fig-turn button + button{border-left:1px solid var(--line)}
+.fig-turn button:hover{background:var(--sky)}
+.fig-turn button:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+.fig-bubble{position:absolute;left:14px;right:14px;bottom:14px;background:#fff;border-radius:8px;padding:14px 16px 15px;box-shadow:0 8px 28px rgba(20,32,46,.16)}
+.fig-bubble:empty{display:none}
+.fig-bubble p{margin:0}
+.fig-x{position:absolute;top:4px;right:4px;width:44px;height:44px;border:0;background:transparent;font-size:1.5rem;line-height:1;color:var(--muted);cursor:pointer;border-radius:6px}
+.fig-x:hover{background:var(--mist);color:var(--ink)}
+.fig-x:focus-visible{outline:2px solid var(--blue)}
+.fig-b-h{padding-right:40px}
+.fig-b-h{font-weight:700;font-size:1.05rem}
+.fig-b-p{color:var(--muted);font-size:.95rem;margin:.25em 0 .6em!important}
+.fig-bubble ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.fig-bubble li{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}
+.fig-bubble a{color:var(--blue);font-weight:600;text-underline-offset:.18em}
+.fig-bubble .fig-obj{font-weight:500;color:var(--ink)}
+.svc-list a.is-hit{background:var(--sky);padding-left:.9rem}
+@media (prefers-reduced-motion:reduce){.fig:not(.is-touched) .fig-spot span{animation:none}}
+@media (max-width:900px){.home-svc .fig{aspect-ratio:auto!important;min-height:560px!important}}
+
+</style>
+<style id="ukazka-css">
+.ukazka-pruh{position:relative;z-index:2147483000;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 14px;margin:0;padding:8px 16px;background:#0b0b0c;color:#e4e4e7;font:500 13px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:0;text-align:center}
+.ukazka-pruh a{color:#5eeaa0;text-decoration:underline;text-underline-offset:3px}
+.ukazka-pruh a:hover{color:#fff}
+.ukazka-pruh a:focus-visible{outline:2px solid #5eeaa0;outline-offset:2px}
+.ukazka-toast{position:fixed;left:50%;bottom:24px;z-index:2147483001;max-width:min(92vw,420px);padding:12px 16px;border-radius:10px;background:#0b0b0c;color:#f4f4f5;font:500 14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.3);transform:translate(-50%,12px);opacity:0;transition:opacity .25s,transform .25s;pointer-events:none}
+.ukazka-toast.is-on{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<div class="ukazka-pruh" role="note"><span>Ukázkový web smyšlené firmy – jména, adresy i kontakty jsou vymyšlené.</span><a href="https://ondrejskovajsa.cz/#prace">← Zpět na portfolio</a></div>
+<a class="skip" href="#obsah">Přeskočit na obsah</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="tb-long">Ošetření hradí VZP, ČPZP a&nbsp;OZP na poukaz od lékaře. Samoplátce ošetříme také.</span>
+    <span class="tb-short">Na poukaz hradí VZP, ČPZP a&nbsp;OZP.</span>
+    <a href="#/cenik">Ceník</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="#/" aria-label="Fyzioterapie Remeš – úvod">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="12" width="26" height="8" rx="4" transform="rotate(-35 16 16)" fill="#1D5FD1"/><rect x="3" y="12" width="26" height="8" rx="4" transform="rotate(35 16 16)" fill="#14202E"/></svg>
+      <span>Fyzioterapie <b>Remeš</b></span>
+    </a>
+    <nav class="main-nav" id="hlavni-menu" aria-label="Hlavní navigace">
+      <ul>
+        <li><a href="#/sluzby">Služby</a></li>
+        <li><a href="#/cenik">Ceník a&nbsp;pojišťovny</a></li>
+        <li><a href="#/o-nas">O nás</a></li>
+        <li><a href="#/kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+    <a class="head-phone" href="tel:+420777309412"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>777&nbsp;309&nbsp;412</a>
+    <a class="btn head-cta" href="#/objednani">Objednat se</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="hlavni-menu" aria-label="Menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg><span class="lbl">Menu</span>
+    </button>
+  </div>
+</header>
+
+<main id="obsah">
+
+<!-- ========== ÚVOD ========== -->
+<div class="page" data-page="uvod" data-title="Fyzioterapie v Hradci Králové">
+  <section class="hero" aria-labelledby="h-uvod">
+    <div class="hero-text">
+      <h1 id="h-uvod" tabindex="-1">Fyzioterapie v&nbsp;Hradci Králové</h1>
+      <p class="hero-lead">Léčíme bolesti zad a&nbsp;krční páteře, rehabilitujeme kolena a&nbsp;ramena po úrazech a&nbsp;operacích a&nbsp;pomáháme běžcům a&nbsp;lezcům. Na poukaz VZP, ČPZP a&nbsp;OZP i&nbsp;pro samoplátce.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#/objednani">Objednat se online</a>
+        <a class="call" href="tel:+420777309412">nebo volejte 777&nbsp;309&nbsp;412</a>
+      </div>
+      <p class="hero-note">Gočárova třída 1520, přízemí s&nbsp;bezbariérovým vstupem. Parkovat můžete ve dvoře.</p>
+    </div>
+    <div class="hero-img">
+      <img class="ph" src="img/01-e08841.webp" alt="Fyzioterapeut při ošetření pacienta" width="1200" height="1000">
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="facts" aria-label="Praktické informace">
+      <div>
+        <h2>Ordinační hodiny</h2>
+        <table class="hours">
+          <tr><th scope="row">Po–Čt</th><td>7–19 h</td></tr>
+          <tr><th scope="row">Pá</th><td>7–14 h</td></tr>
+          <tr><th scope="row">So–Ne</th><td>zavřeno</td></tr>
+        </table>
+      </div>
+      <div>
+        <h2>Kde nás najdete</h2>
+        <p>Gočárova třída 1520<br>500&nbsp;02 Hradec Králové</p>
+        <p><a href="https://mapy.cz/zakladni?q=Go%C4%8D%C3%A1rova%20t%C5%99%C3%ADda%201520%2C%20Hradec%20Kr%C3%A1lov%C3%A9" target="_blank" rel="noopener">Otevřít v&nbsp;Mapy.cz</a></p>
+      </div>
+      <div>
+        <h2>Úhrada</h2>
+        <p>Na poukaz od lékaře hradí VZP, ČPZP a&nbsp;OZP.</p>
+        <p class="num">Samoplátci 900&nbsp;Kč za 50 minut, první vyšetření 1&nbsp;100&nbsp;Kč.</p>
+      </div>
+    </section>
+  </div>
+
+  <section class="home-svc wrap" aria-labelledby="h-home-svc">
+    <h2 id="h-home-svc">S&nbsp;čím k&nbsp;nám můžete přijít</h2>
+    <div class="home-svc-grid">
+      <div>
+        <ul class="svc-list">
+          <li><a href="#/sluzby" data-target="zada"><strong>Bolesti zad a&nbsp;krční páteře</strong><span>Bolest v&nbsp;kříži, ztuhlá šíje, bolest mezi lopatkami</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="#/sluzby" data-target="kolena-ramena"><strong>Rehabilitace kolen a&nbsp;ramen</strong><span>Po úrazech a&nbsp;po operacích</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="#/sluzby" data-target="sport"><strong>Sportovní fyzioterapie</strong><span>Pro běžce a&nbsp;lezce</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="#/sluzby" data-target="kineziotaping"><strong>Kineziotaping</strong><span>Pružné pásky na svaly a&nbsp;klouby</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="#/sluzby" data-target="tehotne"><strong>Cvičení pro těhotné a&nbsp;po porodu</strong><span>Záda, pánev a&nbsp;pánevní dno</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        </ul>
+        <p class="after-list"><a href="#/sluzby">Všechny služby podrobně</a></p>
+      </div>
+      <figure class="frame reveal fig" data-figurina>
+        <div class="fig-stage">
+        <img class="ph fig-fallback" src="img/02-e343d5.webp" alt="Cvičení s&nbsp;odporovou gumou" width="800" height="1000" loading="lazy">
+          <canvas aria-hidden="true"></canvas>
+          <div class="fig-spots" role="group" aria-label="Místa na těle, kde to bolí"></div>
+          <p class="fig-hint">Klikněte, kde vás bolí</p>
+          <div class="fig-turn" role="group" aria-label="Natočit figurínu"><button type="button" data-otoc="0">Zepředu</button><button type="button" data-otoc="180">Zezadu</button></div>
+        </div>
+        <div class="fig-bubble" aria-live="polite"></div>
+      </figure>
+    </div>
+  </section>
+
+  <section class="blue-block" aria-labelledby="h-bring">
+    <div class="wrap">
+      <div>
+        <h2 id="h-bring">Co si vzít s&nbsp;sebou</h2>
+        <ul class="bring">
+          <li>Poukaz na fyzioterapii od lékaře<small>Pokud ošetření hradí pojišťovna.</small></li>
+          <li>Kartičku pojištěnce</li>
+          <li>Lékařské zprávy a&nbsp;snímky<small>Po operaci hlavně operační zprávu, máte-li RTG nebo MR, vezměte i&nbsp;ty.</small></li>
+          <li>Pohodlné oblečení<small>Ideálně kraťasy a&nbsp;tričko nebo tílko, ať je vidět oblast, kterou řešíme.</small></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Jak se objednat</h2>
+        <ol class="steps">
+          <li><strong>Vyplníte krátký formulář</strong><span>S&nbsp;čím přicházíte, jak platíte a&nbsp;které dny se vám hodí.</span></li>
+          <li><strong>Ozveme se vám</strong><span>Termín potvrdíme telefonicky nebo e-mailem.</span></li>
+          <li><strong>Přijdete na první vyšetření</strong><span>Trvá 60 minut, další ošetření 50 minut.</span></li>
+        </ol>
+        <a class="btn btn-white" href="#/objednani">Vyplnit žádost o&nbsp;termín</a>
+        <p class="tel-line">Raději telefonem? Volejte <a href="tel:+420777309412">777&nbsp;309&nbsp;412</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="split" aria-labelledby="h-home-team">
+      <div>
+        <h2 id="h-home-team">Ordinaci vedou dva fyzioterapeuti</h2>
+        <p>Při objednání si můžete vybrat, ke komu chcete chodit, nebo nechat termín na nás.</p>
+        <p class="more"><a href="#/o-nas">O nás a&nbsp;o ordinaci</a></p>
+      </div>
+      <div class="people">
+        <div class="person"><h3>Jakub Remeš</h3><p>fyzioterapeut</p></div>
+        <div class="person"><h3>Petra Šimková</h3><p>fyzioterapeutka</p></div>
+      </div>
+    </section>
+
+    <section class="split" aria-labelledby="h-home-price">
+      <div>
+        <h2 id="h-home-price">Na poukaz i&nbsp;bez něj</h2>
+        <p>S&nbsp;poukazem od praktického nebo odborného lékaře hradí ošetření vaše pojišťovna. Bez poukazu, nebo pokud jste u&nbsp;jiné pojišťovny, platíte podle ceníku.</p>
+        <p class="more"><a href="#/cenik">Ceník a&nbsp;smluvní pojišťovny</a></p>
+      </div>
+      <table class="price-table">
+        <thead><tr><th scope="col">Ošetření</th><th scope="col" style="text-align:right">Cena</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Na poukaz od lékaře<small>VZP, ČPZP, OZP</small></th><td class="p">hradí pojišťovna</td></tr>
+          <tr><th scope="row">První vyšetření<small>60 minut, samoplátci</small></th><td class="p">1&nbsp;100&nbsp;Kč</td></tr>
+          <tr><th scope="row">Ošetření<small>50 minut, samoplátci</small></th><td class="p">900&nbsp;Kč</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+</div>
+
+<!-- ========== SLUŽBY ========== -->
+<div class="page" data-page="sluzby" data-title="Služby">
+  <header class="page-head">
+    <div class="wrap">
+      <h1 tabindex="-1">Služby</h1>
+      <p>Na první návštěvě vás vyšetříme, zjistíme, odkud potíže vycházejí, a&nbsp;domluvíme se na léčbě a&nbsp;cvičení, které budete dělat doma.</p>
+      <ul class="jump">
+        <li><a href="#zada" data-scroll>Záda a&nbsp;krk</a></li>
+        <li><a href="#kolena-ramena" data-scroll>Kolena a&nbsp;ramena</a></li>
+        <li><a href="#sport" data-scroll>Běžci a&nbsp;lezci</a></li>
+        <li><a href="#kineziotaping" data-scroll>Kineziotaping</a></li>
+        <li><a href="#tehotne" data-scroll>Těhotenství a&nbsp;po porodu</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <section class="svc" id="zada" aria-labelledby="h-zada">
+      <div class="svc-text">
+        <h2 id="h-zada">Bolesti zad a&nbsp;krční páteře</h2>
+        <p>Nejčastější důvod, proč lidé přicházejí. Bolest se často vrací, protože se řeší jen samotné bolavé místo. Proto se díváme i&nbsp;na to, jak sedíte, stojíte a&nbsp;hýbete se.</p>
+        <ul>
+          <li>bolest v&nbsp;kříži a&nbsp;bederní páteři</li>
+          <li>ztuhlá šíje, bolest krku a&nbsp;mezi lopatkami</li>
+          <li>bolest, která vystřeluje do ruky nebo nohy</li>
+        </ul>
+        <a class="svc-link" href="#/objednani" data-service="zada">Objednat se kvůli zádům</a>
+      </div>
+      <div class="svc-media">
+        <div class="frame"><img class="ph" src="img/03-9c80a9.webp" alt="Fyzioterapeut cvičí s pacientem na velkém míči" width="900" height="675" loading="lazy"></div>
+      </div>
+    </section>
+
+    <section class="svc" id="kolena-ramena" aria-labelledby="h-kolena">
+      <div class="svc-text">
+        <h2 id="h-kolena">Rehabilitace po úrazech a&nbsp;operacích kolen a&nbsp;ramen</h2>
+        <p>Po operaci nebo úrazu vás provedeme celou rehabilitací – od prvního rozhýbání až po návrat k&nbsp;práci a&nbsp;sportu. Cvičení přidáváme postupně podle toho, jak se kloub hojí.</p>
+        <ul>
+          <li>kolena po operaci vazů nebo menisku</li>
+          <li>ramena po operaci nebo po vykloubení</li>
+          <li>po zlomeninách a&nbsp;podvrtnutích</li>
+        </ul>
+        <p class="note">Na první návštěvu si vezměte operační zprávu a&nbsp;doporučení od lékaře, který vás operoval.</p>
+        <a class="svc-link" href="#/objednani" data-service="koleno">Objednat se na rehabilitaci</a>
+      </div>
+      <div class="svc-media">
+        <div class="frame"><img class="ph" src="img/04-e0f9e6.webp" alt="Fyzioterapeut ošetřuje pacientce rameno" width="900" height="675" loading="lazy"></div>
+      </div>
+    </section>
+
+    <section class="svc" id="sport" aria-labelledby="h-sport">
+      <div class="svc-text">
+        <h2 id="h-sport">Sportovní fyzioterapie pro běžce a&nbsp;lezce</h2>
+        <p>Běh i&nbsp;lezení zatěžují tělo pořád stejným pohybem. Hledáme, proč se přetížení objevilo, a&nbsp;upravíme trénink a&nbsp;cvičení tak, abyste mohli sportovat dál.</p>
+        <ul>
+          <li>běžci: bolest kolen, Achillovy šlachy, chodidel a&nbsp;kyčlí</li>
+          <li>lezci: přetížené prsty, předloktí, lokty a&nbsp;ramena</li>
+          <li>návrat ke sportu po zranění</li>
+        </ul>
+        <a class="svc-link" href="#/objednani" data-service="sport">Objednat sportovní fyzioterapii</a>
+      </div>
+      <div class="svc-media two">
+        <div class="frame tall"><img class="ph" src="img/05-f7f542.webp" alt="Běžec v&nbsp;terénu" width="450" height="600" loading="lazy"></div>
+        <div class="frame tall"><img class="ph" src="img/06-1914a9.webp" alt="Lezec na skalní stěně" width="450" height="600" loading="lazy"></div>
+      </div>
+    </section>
+
+    <section class="svc" id="kineziotaping" aria-labelledby="h-tape">
+      <div class="svc-text">
+        <h2 id="h-tape">Kineziotaping</h2>
+        <p>Pružná páska nalepená na kůži ulevuje od bolesti a&nbsp;podporuje svaly a&nbsp;klouby i&nbsp;mezi ošetřeními. Lepíme ji podle toho, co právě řešíte – na záda, koleno, rameno i&nbsp;během těhotenství.</p>
+        <a class="svc-link" href="#/objednani" data-service="tape">Objednat kineziotaping</a>
+      </div>
+      <div class="svc-media">
+        <div class="frame"><img class="ph" src="img/07-ad40ab.webp" alt="Kineziologická páska nalepená na těle" width="900" height="675" loading="lazy"></div>
+      </div>
+    </section>
+
+    <section class="svc" id="tehotne" aria-labelledby="h-tehotne">
+      <div class="svc-text">
+        <h2 id="h-tehotne">Cvičení pro těhotné a&nbsp;po porodu</h2>
+        <p>V&nbsp;těhotenství se mění držení těla a&nbsp;zátěž zad i&nbsp;pánve. Po porodu je potřeba obnovit sílu břicha a&nbsp;pánevního dna. Cvičení vám sestavíme a&nbsp;naučíme vás ho, abyste ho mohla dělat doma.</p>
+        <ul>
+          <li>bolest zad a&nbsp;pánve v&nbsp;těhotenství</li>
+          <li>pánevní dno po porodu</li>
+          <li>rozestup břišních svalů po porodu</li>
+        </ul>
+        <a class="svc-link" href="#/objednani" data-service="tehotne">Objednat cvičení</a>
+      </div>
+      <div class="svc-media">
+        <div class="frame"><img class="ph" src="img/08-3ced94.webp" alt="Cvičení na podložce s gymnastickým míčem" width="900" height="675" loading="lazy"></div>
+      </div>
+    </section>
+  </div>
+
+  <section class="blue-block" aria-labelledby="h-svc-cta">
+    <div class="wrap">
+      <div>
+        <h2 id="h-svc-cta">Nevíte, která služba je ta vaše?</h2>
+        <p>Nevadí. Ve formuláři zvolte „Jiné / nevím“ a&nbsp;popište potíže vlastními slovy. Na prvním vyšetření se všechno vyjasní.</p>
+      </div>
+      <div>
+        <a class="btn btn-white" href="#/objednani">Přejít k&nbsp;objednání</a>
+        <p class="tel-line">Telefon <a href="tel:+420777309412">777&nbsp;309&nbsp;412</a>, po–čt 7–19 h, pá 7–14 h.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ========== CENÍK ========== -->
+<div class="page" data-page="cenik" data-title="Ceník a pojišťovny">
+  <header class="page-head">
+    <div class="wrap">
+      <h1 tabindex="-1">Ceník a&nbsp;pojišťovny</h1>
+      <p>Máme smlouvu s&nbsp;VZP, ČPZP a&nbsp;OZP. S&nbsp;poukazem od lékaře ošetření hradí pojišťovna, bez poukazu platíte jako samoplátce.</p>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <section class="section cols-2" aria-labelledby="h-cenik">
+      <div>
+        <h2 id="h-cenik" style="margin-bottom:1.4rem">Ceník pro samoplátce</h2>
+        <table class="price-table">
+          <thead><tr><th scope="col">Ošetření</th><th scope="col">Délka</th><th scope="col" style="text-align:right">Cena</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">První vyšetření a&nbsp;ošetření</th><td class="num">60 min</td><td class="p">1&nbsp;100&nbsp;Kč</td></tr>
+            <tr><th scope="row">Další ošetření</th><td class="num">50 min</td><td class="p">900&nbsp;Kč</td></tr>
+          </tbody>
+        </table>
+        <p class="muted" style="margin-top:1rem">Ceny platí pro všechny služby – záda, rehabilitaci, sportovní fyzioterapii, kineziotaping i&nbsp;cvičení pro těhotné a&nbsp;po porodu.</p>
+      </div>
+      <div>
+        <h2 style="margin-bottom:1.4rem">Smluvní pojišťovny</h2>
+        <table class="price-table">
+          <tbody>
+            <tr><th scope="row">VZP<small>Všeobecná zdravotní pojišťovna</small></th><td class="p">111</td></tr>
+            <tr><th scope="row">ČPZP<small>Česká průmyslová zdravotní pojišťovna</small></th><td class="p">205</td></tr>
+            <tr><th scope="row">OZP<small>Oborová zdravotní pojišťovna</small></th><td class="p">207</td></tr>
+          </tbody>
+        </table>
+        <p class="muted" style="margin-top:1rem">Pojištěnce ostatních pojišťoven rádi ošetříme jako samoplátce.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="h-poukaz">
+      <div class="prose">
+        <h2 id="h-poukaz">Jak to funguje s&nbsp;poukazem</h2>
+        <p>Poukaz na fyzioterapii vám vystaví praktický lékař nebo odborný lékař, například ortoped či neurolog. Na poukazu je uvedeno, kolik ošetření vám lékař předepsal.</p>
+        <p>Při objednání zvolte „Na poukaz“ a&nbsp;poukaz spolu s&nbsp;kartičkou pojištěnce přineste na první návštěvu. Bez poukazu nemůžeme ošetření pojišťovně vykázat.</p>
+        <div class="cta-row">
+          <a class="btn" href="#/objednani">Objednat se na poukaz</a>
+          <a href="tel:+420777309412">Dotaz k&nbsp;poukazu: 777&nbsp;309&nbsp;412</a>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- ========== OBJEDNÁNÍ ========== -->
+<div class="page" data-page="objednani" data-title="Objednat se online">
+  <header class="page-head">
+    <div class="wrap">
+      <h1 tabindex="-1">Objednat se online</h1>
+      <p>Vyplňte, s&nbsp;čím přicházíte a&nbsp;kdy můžete. Termín vám potvrdíme telefonicky nebo e-mailem.</p>
+    </div>
+  </header>
+
+  <div class="wrap booking">
+    <section aria-labelledby="h-form">
+      <h2 id="h-form">Žádost o&nbsp;termín</h2>
+      <form id="booking-form" class="form-grid" novalidate>
+        <div class="field">
+          <label for="b-sluzba">S&nbsp;čím přicházíte</label>
+          <select id="b-sluzba" name="sluzba">
+            <option value="zada">Bolesti zad a krční páteře</option>
+            <option value="koleno">Rehabilitace kolena po úrazu nebo operaci</option>
+            <option value="rameno">Rehabilitace ramene po úrazu nebo operaci</option>
+            <option value="sport">Sportovní fyzioterapie (běh, lezení)</option>
+            <option value="tape">Kineziotaping</option>
+            <option value="tehotne">Cvičení v těhotenství nebo po porodu</option>
+            <option value="jine">Jiné / nevím</option>
+          </select>
+        </div>
+
+        <fieldset>
+          <legend>Jste u&nbsp;nás poprvé?</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="navsteva" value="prvni" checked><span>Ano, jdu poprvé</span></label>
+            <label class="choice"><input type="radio" name="navsteva" value="dalsi"><span>Už k&nbsp;vám chodím</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Úhrada</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="uhrada" value="poukaz" checked><span>Na poukaz (VZP, ČPZP, OZP)</span></label>
+            <label class="choice"><input type="radio" name="uhrada" value="samoplatce"><span>Samoplátce</span></label>
+          </div>
+        </fieldset>
+
+        <p class="price-hint num" id="price-hint" aria-live="polite">Ošetření hradí vaše pojišťovna. Vezměte si poukaz a&nbsp;kartičku pojištěnce.</p>
+
+        <fieldset>
+          <legend>Ke komu</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="terapeut" value="kdokoli" checked><span>Je mi to jedno</span></label>
+            <label class="choice"><input type="radio" name="terapeut" value="remes"><span>Jakub Remeš</span></label>
+            <label class="choice"><input type="radio" name="terapeut" value="simkova"><span>Petra Šimková</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Které dny se vám hodí</legend>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="den" value="po"><span>Po</span></label>
+            <label class="choice"><input type="checkbox" name="den" value="ut"><span>Út</span></label>
+            <label class="choice"><input type="checkbox" name="den" value="st"><span>St</span></label>
+            <label class="choice"><input type="checkbox" name="den" value="ct"><span>Čt</span></label>
+            <label class="choice"><input type="checkbox" name="den" value="pa"><span>Pá</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>V&nbsp;kolik hodin</legend>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="cas" value="rano"><span>7–10 h</span></label>
+            <label class="choice"><input type="checkbox" name="cas" value="dopoledne"><span>10–13 h</span></label>
+            <label class="choice"><input type="checkbox" name="cas" value="odpoledne"><span>13–16 h</span></label>
+            <label class="choice"><input type="checkbox" name="cas" value="vecer"><span>16–19 h (po–čt)</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="b-jmeno">Jméno a&nbsp;příjmení <span class="req" aria-hidden="true">*</span></label>
+          <input id="b-jmeno" name="jmeno" type="text" autocomplete="name" required>
+        </div>
+        <div class="two-fields">
+          <div class="field">
+            <label for="b-tel">Telefon <span class="req" aria-hidden="true">*</span></label>
+            <input id="b-tel" name="telefon" type="tel" autocomplete="tel" inputmode="tel" required>
+          </div>
+          <div class="field">
+            <label for="b-mail">E-mail</label>
+            <input id="b-mail" name="email" type="email" autocomplete="email">
+          </div>
+        </div>
+        <div class="field">
+          <label for="b-pozn">Poznámka</label>
+          <textarea id="b-pozn" name="poznamka" aria-describedby="b-pozn-help"></textarea>
+          <small id="b-pozn-help">Nepovinné. Stačí pár slov, například „bolí mě koleno po běhu“ nebo „6 týdnů po operaci ramene“.</small>
+        </div>
+        <p class="form-error" id="b-error" role="alert" hidden>Vyplňte prosím jméno a&nbsp;telefon.</p>
+        <div class="form-foot">
+          <button class="btn" type="submit">Odeslat žádost o&nbsp;termín</button>
+          <a href="#/osobni-udaje">Jak zpracováváme osobní údaje</a>
+        </div>
+      </form>
+      <div class="thanks" id="booking-thanks" role="status" tabindex="-1" hidden>
+        <h2>Děkujeme, žádost jsme přijali</h2>
+        <p>Ozveme se vám v&nbsp;ordinačních hodinách a&nbsp;termín potvrdíme. Kdyby něco spěchalo, volejte <a href="tel:+420777309412">777&nbsp;309&nbsp;412</a>.</p>
+      </div>
+    </section>
+
+    <aside class="aside-wrap" aria-label="Před návštěvou">
+      <div class="aside">
+        <h2>Co si vzít s&nbsp;sebou</h2>
+        <ul>
+          <li>poukaz od lékaře, pokud hradí pojišťovna</li>
+          <li>kartičku pojištěnce</li>
+          <li>lékařské zprávy, po operaci operační zprávu</li>
+          <li>snímky RTG nebo MR, pokud je máte</li>
+          <li>pohodlné oblečení – kraťasy a&nbsp;tričko nebo tílko</li>
+        </ul>
+      </div>
+      <div class="aside">
+        <h2>Délka a&nbsp;cena</h2>
+        <p class="num">První vyšetření 60 minut, samoplátci 1&nbsp;100&nbsp;Kč. Další ošetření 50 minut, samoplátci 900&nbsp;Kč.</p>
+      </div>
+      <div class="aside">
+        <h2>Nemůžete přijít?</h2>
+        <p>Dejte nám prosím vědět co nejdřív na <a href="tel:+420777309412">777&nbsp;309&nbsp;412</a> nebo <a href="mailto:recepce@fyzioremes.cz">recepce@fyzioremes.cz</a>, ať termín může dostat někdo jiný.</p>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<!-- ========== O NÁS ========== -->
+<div class="page" data-page="o-nas" data-title="O nás">
+  <header class="page-head">
+    <div class="wrap">
+      <h1 tabindex="-1">O nás</h1>
+      <p>Fyzioterapie Remeš je ambulance na Gočárově třídě v&nbsp;Hradci Králové. Vedou ji fyzioterapeuti Jakub Remeš a&nbsp;Petra Šimková.</p>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <section class="section" aria-labelledby="h-tym">
+      <h2 id="h-tym" style="margin-bottom:2rem">Fyzioterapeuti</h2>
+      <div class="team">
+        <article>
+          <div class="ph-frame">Sem patří fotka – Jakub Remeš</div>
+          <h2>Jakub Remeš</h2>
+          <p class="role">fyzioterapeut</p>
+          <p class="bio">[Krátký medailonek: vzdělání, praxe, na co se zaměřuje.]</p>
+        </article>
+        <article>
+          <div class="ph-frame">Sem patří fotka – Petra Šimková</div>
+          <h2>Petra Šimková</h2>
+          <p class="role">fyzioterapeutka</p>
+          <p class="bio">[Krátký medailonek: vzdělání, praxe, na co se zaměřuje.]</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section cols-2" aria-labelledby="h-ordinace" style="border-top:1px solid var(--line);padding-top:clamp(56px,7vw,96px)">
+      <div class="prose">
+        <h2 id="h-ordinace">Ordinace</h2>
+        <p>Najdete nás v&nbsp;přízemí domu Gočárova třída 1520. Vstup je bezbariérový, takže k&nbsp;nám dojedete i&nbsp;na vozíku, s&nbsp;berlemi nebo s&nbsp;kočárkem. Parkovat můžete ve dvoře.</p>
+        <p>Ošetřujeme pojištěnce VZP, ČPZP a&nbsp;OZP na poukaz od lékaře i&nbsp;samoplátce.</p>
+        <div class="cta-row">
+          <a class="btn" href="#/objednani">Objednat se k&nbsp;nám</a>
+          <a href="#/kontakt">Jak se k&nbsp;nám dostat</a>
+        </div>
+      </div>
+      <div class="ph-frame wide">Sem patří fotka ordinace nebo vchodu</div>
+    </section>
+  </div>
+</div>
+
+<!-- ========== KONTAKT ========== -->
+<div class="page" data-page="kontakt" data-title="Kontakt">
+  <header class="page-head">
+    <div class="wrap">
+      <h1 tabindex="-1">Kontakt</h1>
+      <p>Gočárova třída 1520, 500&nbsp;02 Hradec Králové. Přízemí, bezbariérový vstup, parkování ve dvoře.</p>
+    </div>
+  </header>
+
+  <div class="wrap contact-grid">
+    <div>
+      <div class="cblock">
+        <h2>Telefon a&nbsp;e-mail</h2>
+        <a class="big-link num" href="tel:+420777309412">777&nbsp;309&nbsp;412</a><br>
+        <a class="big-link" href="mailto:recepce@fyzioremes.cz">recepce@fyzioremes.cz</a>
+      </div>
+      <div class="cblock">
+        <h2>Ordinační hodiny</h2>
+        <table class="hours">
+          <tr><th scope="row">Pondělí–čtvrtek</th><td>7–19 h</td></tr>
+          <tr><th scope="row">Pátek</th><td>7–14 h</td></tr>
+          <tr><th scope="row">Sobota, neděle</th><td>zavřeno</td></tr>
+        </table>
+      </div>
+      <div class="cblock">
+        <h2>Cesta k&nbsp;nám</h2>
+        <p>Fyzioterapie Remeš<br>Gočárova třída 1520<br>500&nbsp;02 Hradec Králové</p>
+        <p>Ordinace je v&nbsp;přízemí s&nbsp;bezbariérovým vstupem. Autem můžete zajet do dvora a&nbsp;zaparkovat tam.</p>
+        <p><a href="https://mapy.cz/zakladni?q=Go%C4%8D%C3%A1rova%20t%C5%99%C3%ADda%201520%2C%20Hradec%20Kr%C3%A1lov%C3%A9" target="_blank" rel="noopener">Zobrazit na mapě (Mapy.cz)</a></p>
+      </div>
+      <div class="cblock">
+        <h2>Provozovatel</h2>
+        <p>[obchodní firma / jméno provozovatele]<br>Sídlo: [sídlo]<br>IČO: [IČO]<br>[zápis v rejstříku]</p>
+      </div>
+    </div>
+
+    <section aria-labelledby="h-msg">
+      <h2 id="h-msg">Napište nám</h2>
+      <p class="muted" style="margin-bottom:1.4rem">Na dotazy odpovídáme v&nbsp;ordinačních hodinách. Termín si raději <a href="#/objednani">rezervujte přes formulář objednání</a>.</p>
+      <form id="contact-form" class="form-grid" novalidate>
+        <div class="field">
+          <label for="c-jmeno">Jméno <span class="req" aria-hidden="true">*</span></label>
+          <input id="c-jmeno" name="jmeno" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="c-kontakt">E-mail nebo telefon <span class="req" aria-hidden="true">*</span></label>
+          <input id="c-kontakt" name="kontakt" type="text" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="c-zprava">Zpráva <span class="req" aria-hidden="true">*</span></label>
+          <textarea id="c-zprava" name="zprava" required></textarea>
+        </div>
+        <p class="form-error" id="c-error" role="alert" hidden>Vyplňte prosím všechna pole.</p>
+        <div class="form-foot">
+          <button class="btn" type="submit">Odeslat zprávu</button>
+          <a href="#/osobni-udaje">Jak zpracováváme osobní údaje</a>
+        </div>
+      </form>
+      <div class="thanks" id="contact-thanks" role="status" tabindex="-1" hidden>
+        <h2>Děkujeme za zprávu</h2>
+        <p>Odpovíme vám co nejdřív, nejpozději další pracovní den.</p>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- ========== OSOBNÍ ÚDAJE ========== -->
+<div class="page" data-page="osobni-udaje" data-title="Ochrana osobních údajů">
+  <header class="page-head">
+    <div class="wrap">
+      <h1 tabindex="-1">Ochrana osobních údajů</h1>
+      <p>Jaké údaje o&nbsp;vás zpracováváme, proč a&nbsp;jak dlouho. Platí pro tento web, objednání a&nbsp;ošetření v&nbsp;naší ordinaci.</p>
+    </div>
+  </header>
+
+  <div class="wrap section">
+    <div class="prose">
+      <h2>Kdo údaje zpracovává</h2>
+      <p>Správcem osobních údajů je [obchodní firma / jméno provozovatele], sídlo [sídlo], IČO [IČO], [zápis v&nbsp;rejstříku], provozovatel Fyzioterapie Remeš, Gočárova třída 1520, 500&nbsp;02 Hradec Králové. S&nbsp;dotazy k&nbsp;osobním údajům se obracejte na <a href="mailto:recepce@fyzioremes.cz">recepce@fyzioremes.cz</a> nebo <a href="tel:+420777309412">777&nbsp;309&nbsp;412</a>.</p>
+
+      <h2>Jaké údaje a&nbsp;proč</h2>
+      <h3>Žádost o&nbsp;termín</h3>
+      <p>Jméno, telefon, e-mail, zvolenou službu, způsob úhrady, preferované dny a&nbsp;časy a&nbsp;poznámku. Potřebujeme je, abychom vám mohli domluvit termín. Právním základem jsou kroky před uzavřením smlouvy o&nbsp;poskytnutí zdravotní služby (čl.&nbsp;6 odst.&nbsp;1 písm.&nbsp;b GDPR).</p>
+      <p>Pokud do poznámky napíšete, co vás trápí, jde o&nbsp;údaj o&nbsp;zdraví. Používáme ho jen k&nbsp;přípravě na vaše ošetření (čl.&nbsp;9 odst.&nbsp;2 písm.&nbsp;h GDPR). Poznámka je nepovinná.</p>
+      <h3>Dotaz přes kontaktní formulář nebo e-mail</h3>
+      <p>Jméno, kontakt a&nbsp;text zprávy, abychom vám mohli odpovědět. Právním základem je náš oprávněný zájem odpovídat na dotazy (čl.&nbsp;6 odst.&nbsp;1 písm.&nbsp;f GDPR).</p>
+      <h3>Ošetření</h3>
+      <p>O&nbsp;každém ošetření vedeme zdravotnickou dokumentaci, jak nám ukládá zákon č.&nbsp;372/2011&nbsp;Sb., o&nbsp;zdravotních službách. U&nbsp;samoplátců vystavujeme účetní doklady podle účetních a&nbsp;daňových předpisů.</p>
+
+      <h2>Jak dlouho údaje uchováváme</h2>
+      <ul>
+        <li>žádosti o&nbsp;termín a&nbsp;dotazy, na které nenavázalo ošetření: nejvýše 1 rok</li>
+        <li>zdravotnickou dokumentaci: po dobu, kterou stanoví vyhláška č.&nbsp;98/2012&nbsp;Sb., o&nbsp;zdravotnické dokumentaci</li>
+        <li>účetní doklady: 10 let podle daňových předpisů</li>
+      </ul>
+
+      <h2>Komu údaje předáváme</h2>
+      <p>Poskytovateli webhostingu a&nbsp;e-mailu, který pro nás provozuje web a&nbsp;schránku. U&nbsp;ošetření na poukaz vykazujeme péči vaší zdravotní pojišťovně (VZP, ČPZP nebo OZP), jak nám ukládá zákon. Údaje neprodáváme a&nbsp;nepředáváme je k&nbsp;reklamním účelům.</p>
+
+      <h2>Vaše práva</h2>
+      <p>Máte právo na přístup ke svým údajům, jejich opravu, výmaz, omezení zpracování, přenositelnost a&nbsp;právo vznést námitku proti zpracování na základě oprávněného zájmu. Pokud jste udělili souhlas, můžete ho kdykoli odvolat. Stačí napsat na <a href="mailto:recepce@fyzioremes.cz">recepce@fyzioremes.cz</a>. Některé údaje ze zdravotnické dokumentace nesmíme smazat dříve, než uplyne zákonná lhůta.</p>
+      <p>Pokud si myslíte, že s&nbsp;údaji nakládáme v&nbsp;rozporu s&nbsp;předpisy, můžete podat stížnost u&nbsp;Úřadu pro ochranu osobních údajů, <a href="https://www.uoou.gov.cz" target="_blank" rel="noopener">www.uoou.gov.cz</a>.</p>
+
+      <h2 id="cookies">Cookies</h2>
+      <p>Tento web nepoužívá cookies ani analytické a&nbsp;reklamní nástroje a&nbsp;do vašeho prohlížeče nic neukládá. Proto po vás nežádáme souhlas.</p>
+      <p>Při načtení stránky se stahují písma ze služby Google Fonts. Provozovatel, Google Ireland Ltd., přitom vidí vaši IP adresu a&nbsp;může ji zpracovávat i&nbsp;mimo EU v&nbsp;rámci EU–US Data Privacy Framework. Skripty pro animace načítáme ze sítě jsDelivr, která rovněž vidí IP adresu. Mapu nevkládáme – odkaz vás přesměruje na Mapy.cz, kde platí jejich podmínky.</p>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div>
+      <div class="foot-logo">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="12" width="26" height="8" rx="4" transform="rotate(-35 16 16)" fill="#6E9BEA"/><rect x="3" y="12" width="26" height="8" rx="4" transform="rotate(35 16 16)" fill="#fff"/></svg>
+        <span>Fyzioterapie <b>Remeš</b></span>
+      </div>
+      <p>Gočárova třída 1520<br>500&nbsp;02 Hradec Králové</p>
+      <p class="foot-op">Provozovatel: [obchodní firma / jméno provozovatele], sídlo [sídlo], IČO [IČO], [zápis v&nbsp;rejstříku]</p>
+    </div>
+    <div>
+      <h2>Ordinační hodiny</h2>
+      <table class="hours">
+        <tr><th scope="row">Po–Čt</th><td>7–19 h</td></tr>
+        <tr><th scope="row">Pá</th><td>7–14 h</td></tr>
+        <tr><th scope="row">So–Ne</th><td>zavřeno</td></tr>
+      </table>
+    </div>
+    <div>
+      <h2>Kontakt</h2>
+      <ul>
+        <li><a href="tel:+420777309412">777&nbsp;309&nbsp;412</a></li>
+        <li><a href="mailto:recepce@fyzioremes.cz">recepce@fyzioremes.cz</a></li>
+        <li><a href="#/objednani">Objednání online</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Stránky</h2>
+      <ul>
+        <li><a href="#/">Úvod</a></li>
+        <li><a href="#/sluzby">Služby</a></li>
+        <li><a href="#/cenik">Ceník a&nbsp;pojišťovny</a></li>
+        <li><a href="#/objednani">Objednání</a></li>
+        <li><a href="#/o-nas">O nás</a></li>
+        <li><a href="#/kontakt">Kontakt</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 Fyzioterapie Remeš</span>
+    <a href="#/osobni-udaje">Ochrana osobních údajů</a>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+  var root=document.documentElement;
+  root.classList.add('js');
+  var FIRM='Fyzioterapie Remeš';
+  var pages=[].slice.call(document.querySelectorAll('.page'));
+  var menuBtn=document.querySelector('.menu-btn');
+  var nav=document.getElementById('hlavni-menu');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function closeMenu(){nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+
+  function slugFromHash(){
+    var h=location.hash.replace(/^#\/?/,'').split('?')[0];
+    return h||'uvod';
+  }
+
+  function show(slug,focus,target){
+    var page=pages.find(function(p){return p.dataset.page===slug;})||pages.find(function(p){return p.dataset.page==='uvod';});
+    pages.forEach(function(p){p.classList.toggle('is-active',p===page);});
+    var current=page.dataset.page==='uvod'?'#/':'#/'+page.dataset.page;
+    document.querySelectorAll('a[href^="#/"]').forEach(function(a){
+      if(a.getAttribute('href')===current&&!a.classList.contains('logo')) a.setAttribute('aria-current','page');
+      else a.removeAttribute('aria-current');
+    });
+    document.title=page.dataset.title+' – '+FIRM;
+    closeMenu();
+    var el=target?document.getElementById(target):null;
+    if(el){
+      var y=el.getBoundingClientRect().top+window.pageYOffset-90;
+      window.scrollTo(0,y);
+    }else{
+      window.scrollTo(0,0);
+    }
+    if(focus){
+      var h=page.querySelector('h1');
+      if(h) h.focus({preventScroll:true});
+    }
+    if(window.ScrollTrigger) ScrollTrigger.refresh();
+  }
+
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a[href^="#/"]');
+    if(a){
+      if(e.metaKey||e.ctrlKey||e.shiftKey||e.button===1) return;
+      e.preventDefault();
+      var href=a.getAttribute('href');
+      var slug=href.replace(/^#\/?/,'')||'uvod';
+      if(a.dataset.service){
+        var sel=document.getElementById('b-sluzba');
+        if(sel) sel.value=a.dataset.service;
+      }
+      show(slug,true,a.dataset.target||null);
+      try{history.pushState(null,'',href);}catch(err){}
+      return;
+    }
+    var j=e.target.closest('a[data-scroll]');
+    if(j){
+      var t=document.querySelector(j.getAttribute('href'));
+      if(t){
+        e.preventDefault();
+        window.scrollTo({top:t.getBoundingClientRect().top+window.pageYOffset-90,behavior:reduce?'auto':'smooth'});
+        var h2=t.querySelector('h2');
+        if(h2){h2.setAttribute('tabindex','-1');h2.focus({preventScroll:true});}
+      }
+    }
+  });
+  window.addEventListener('popstate',function(){show(slugFromHash(),true);});
+  window.addEventListener('hashchange',function(){
+    if(location.hash.indexOf('#/')===0||location.hash==='') show(slugFromHash(),true);
+  });
+  show(slugFromHash(),false);
+
+  /* booking form */
+  var bf=document.getElementById('booking-form');
+  var hint=document.getElementById('price-hint');
+  function updHint(){
+    var pay=bf.querySelector('[name=uhrada]:checked').value;
+    var first=bf.querySelector('[name=navsteva]:checked').value;
+    if(pay==='poukaz') hint.textContent='Ošetření hradí vaše pojišťovna. Vezměte si poukaz a\u00a0kartičku pojištěnce.';
+    else if(first==='prvni') hint.textContent='První vyšetření trvá 60 minut a\u00a0stojí 1\u00a0100\u00a0Kč.';
+    else hint.textContent='Ošetření trvá 50 minut a\u00a0stojí 900\u00a0Kč.';
+  }
+  bf.addEventListener('change',updHint);
+  bf.addEventListener('submit',function(e){
+    e.preventDefault();
+    var err=document.getElementById('b-error');
+    var ok=bf.jmeno.value.trim()&&bf.telefon.value.trim();
+    if(!ok){err.hidden=false;(bf.jmeno.value.trim()?bf.telefon:bf.jmeno).focus();return;}
+    err.hidden=true;
+    bf.hidden=true;
+    var t=document.getElementById('booking-thanks');
+    t.hidden=false;t.focus();
+  });
+
+  /* contact form */
+  var cf=document.getElementById('contact-form');
+  cf.addEventListener('submit',function(e){
+    e.preventDefault();
+    var err=document.getElementById('c-error');
+    if(!cf.jmeno.value.trim()||!cf.kontakt.value.trim()||!cf.zprava.value.trim()){err.hidden=false;return;}
+    err.hidden=true;
+    cf.hidden=true;
+    var t=document.getElementById('contact-thanks');
+    t.hidden=false;t.focus();
+  });
+
+  /* motion: hero on load, a few images on scroll */
+  if(window.gsap&&!reduce){
+    if(window.ScrollTrigger) gsap.registerPlugin(ScrollTrigger);
+    var home=document.querySelector('.page[data-page="uvod"]');
+    if(home.classList.contains('is-active')){
+      var tl=gsap.timeline({defaults:{ease:'power2.out'}});
+      tl.from('.hero-img img',{scale:1.05,opacity:0,duration:1.1})
+        .from('.hero-text > *',{y:18,opacity:0,duration:.7,stagger:.09},'-=.8');
+    }
+    if(window.ScrollTrigger){
+      gsap.utils.toArray('.reveal img, .svc-media .frame').forEach(function(el){
+        gsap.from(el,{opacity:0,y:24,duration:.8,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 88%',once:true}});
+      });
+    }
+  }
+})();
+</script>
+
+<!-- Fotografie: Shixart1985, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Child_receiving_physical_therapy_treatment_for_back_pain_in_a_comfortable_clinic_setting_during_the_day.jpg); Nenad Stojkovic, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Attractive_young_blonde_woman_have_exercise_with_tape_in_the_gym.jpg); IQP, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Spa_Picture_2.jpg); ValeryGL, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Trail_running_moscow.jpg); deok rae jo, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:%EC%9E%A5%EC%88%98%ED%8A%B8%EB%A0%88%EC%9D%BC%ED%88%AC%EC%96%B4_-_2025_-_P1247108.jpg) -->
+<p class="photo-credits" style="margin:0;padding:10px 16px;font:12px/1.5 system-ui,sans-serif;color:inherit;opacity:.8;text-align:center">Fotografie: Shixart1985, CC BY 2.0, Wikimedia Commons · Nenad Stojkovic, CC BY 2.0, Wikimedia Commons · IQP, CC BY-SA 3.0, Wikimedia Commons · ValeryGL, CC BY-SA 4.0, Wikimedia Commons · deok rae jo, CC BY 2.0, Wikimedia Commons</p>
+
+<!-- Ilustrační fotografie (Wikimedia Commons): Kalyanamkaroti, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Physiotherapy_Centre.jpg); U.S. Air Force photo by Staff Sgt. Sadie Colbert, Public domain (https://commons.wikimedia.org/wiki/File:Meaning_beyond_movement-_JTF-Bravo_physical_therapist_provides_hope_to_Honduran_communities_(9352743).jpg); Joshua Tree National Park, Public domain (https://commons.wikimedia.org/wiki/File:Climber_Steward_climbing_at_White_Cliffs_of_Dover_(51132141561).jpg); Tyler Read, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Abdominal_Exercise.jpg) -->
+<p class="photo-credits" style="margin:0;padding:10px 16px;font:12px/1.5 system-ui,sans-serif;color:inherit;opacity:.8;text-align:center">Ilustrační fotografie: Kalyanamkaroti, CC BY-SA 4.0, Wikimedia Commons · U.S. Air Force photo by Staff Sgt. Sadie Colbert, Public domain, Wikimedia Commons · Joshua Tree National Park, Public domain, Wikimedia Commons · Tyler Read, CC BY 2.0, Wikimedia Commons</p>
+<script type="module">
+import * as THREE from "three";
+import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+
+// Dřevěná kreslířská figurína z kloubových dílů + klikací místa na těle.
+// Místa jsou skutečná tlačítka v HTML (přístupná z klávesnice), 3D scéna je jen obraz.
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// místo na těle → služba z webu (texty převzaté ze stránky Služby)
+const SLUZBY = {
+  zada: { nazev: "Bolesti zad a krční páteře", cil: "zada", obj: "zada" },
+  kolena: { nazev: "Rehabilitace kolen a ramen po úrazech a operacích", cil: "kolena-ramena", obj: "koleno" },
+  sport: { nazev: "Sportovní fyzioterapie pro běžce a lezce", cil: "sport", obj: "sport" },
+  tehotne: { nazev: "Cvičení pro těhotné a po porodu", cil: "tehotne", obj: "tehotne" },
+};
+// [název, popis, pozice, normála (kam „kouká“), služby] – místa uprostřed těla jednou,
+// párová místa (rameno, loket, prsty, kyčel, koleno, Achillovka) se zrcadlí na obě strany
+const STRED = [
+  ["Krk a šíje", "ztuhlá šíje, bolest krku", [0, 1.6, -0.07], [0, 0.2, -1], ["zada"]],
+  ["Mezi lopatkami", "bolest mezi lopatkami", [0, 1.4, -0.15], [0, 0, -1], ["zada"]],
+  ["Kříž a bedra", "bolest v kříži a bederní páteři, i když vystřeluje do nohy", [0, 1.08, -0.14], [0, 0, -1], ["zada"]],
+  ["Pánev a břicho", "záda a pánev v těhotenství, pánevní dno a břicho po porodu", [0, 1.04, 0.15], [0, 0, 1], ["tehotne"]],
+];
+const PAROVA = [
+  ["Rameno", "po operaci nebo vykloubení, přetížené rameno u lezců", [0.25, 1.5, 0], [1, 0.3, 0.2], ["kolena", "sport"]],
+  ["Loket a předloktí", "přetížené lokty a předloktí u lezců", [0.33, 1.2, -0.02], [1, 0, -0.3], ["sport"]],
+  ["Prsty", "přetížené prsty u lezců", [0.36, 0.84, 0.02], [0.6, 0, 0.8], ["sport"]],
+  ["Kyčel", "bolest kyčle u běžců", [0.17, 0.98, 0.04], [1, 0, 0.6], ["sport"]],
+  ["Koleno", "po operaci vazů nebo menisku, bolest kolen u běžců", [0.11, 0.53, 0.08], [0.2, 0, 1], ["kolena", "sport"]],
+  ["Achillova šlacha", "bolest Achillovy šlachy a chodidla u běžců", [0.1, 0.14, -0.07], [0.3, 0, -1], ["sport"]],
+];
+const MISTA = [
+  ...STRED,
+  ...PAROVA.flatMap(([n, p, [x, y, z], [nx, ny, nz], sl]) => [
+    [n, p, [x, y, z], [nx, ny, nz], sl],
+    [n, p, [-x, y, z], [-nx, ny, nz], sl],
+  ]),
+];
+
+async function init(box) {
+  const stage = box.querySelector(".fig-stage");
+  const canvas = stage.querySelector("canvas");
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFShadowMap;
+  const scene = new THREE.Scene();
+  scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
+  scene.environmentIntensity = 0.7;
+
+  // dřevo: lakovaný buk, kresba běží podél dílů (u soustružených dílů je osa v textuře svisle)
+  const wc = document.createElement("canvas"); wc.width = 512; wc.height = 512;
+  const g = wc.getContext("2d");
+  const bg = g.createLinearGradient(0, 0, 512, 0);
+  bg.addColorStop(0, "#e6c99d"); bg.addColorStop(0.5, "#ecd3ab"); bg.addColorStop(1, "#e2c497");
+  g.fillStyle = bg; g.fillRect(0, 0, 512, 512);
+  let seed = 7; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  for (let i = 0; i < 120; i++) {
+    g.strokeStyle = `rgba(${140 + rnd() * 30 | 0},${92 + rnd() * 25 | 0},${50 + rnd() * 20 | 0},${0.04 + rnd() * 0.1})`;
+    g.lineWidth = 0.5 + rnd() * 2.2;
+    const x = rnd() * 512, ph = rnd() * 6, amp = 1 + rnd() * 4;
+    g.beginPath(); g.moveTo(x, 0);
+    for (let y = 0; y <= 512; y += 16) g.lineTo(x + Math.sin(y / 70 + ph) * amp + Math.sin(y / 23 + ph * 2) * 0.8, y);
+    g.stroke();
+  }
+  const tex = new THREE.CanvasTexture(wc); tex.colorSpace = THREE.SRGBColorSpace; tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+  tex.anisotropy = 4;
+  const woodBase = new THREE.MeshPhysicalMaterial({ map: tex, roughness: 0.42, metalness: 0, clearcoat: 0.45, clearcoatRoughness: 0.35, sheen: 0.3, sheenRoughness: 0.6, sheenColor: new THREE.Color(0xfff1dc) });
+  const woodDark = new THREE.MeshPhysicalMaterial({ color: 0x7a5434, roughness: 0.38, clearcoat: 0.6, clearcoatRoughness: 0.25 });
+  const metal = new THREE.MeshStandardMaterial({ color: 0xb9b2a8, metalness: 0.85, roughness: 0.3 });
+
+  const fig = new THREE.Group();
+  const Y = new THREE.Vector3(0, 1, 0);
+  const V = (p) => new THREE.Vector3(...p);
+  const parts = []; // { mesh, a, b } – úsečka dílu, podle ní se hledá díl u kliknutého místa
+  const part = (geo, { tone = 0xffffff, a, b } = {}) => {
+    const m = new THREE.Mesh(geo, woodBase.clone());
+    m.material.color.set(tone);
+    m.userData.tone = m.material.color.clone();
+    m.castShadow = true; m.receiveShadow = true; fig.add(m);
+    if (a) parts.push({ mesh: m, a: V(a), b: V(b || a) });
+    return m;
+  };
+  const lathe = (pts, seg = 32) => new THREE.LatheGeometry(pts.map(([r, y]) => new THREE.Vector2(r, y)), seg);
+  // soustružený díl od A (nahoře) k B (dole): zužuje se z rA na rB, mírně vypouklý jako sval
+  const limb = (a, b, rA, rB = rA, bulge = 0.1, opt = {}) => {
+    const A = V(a), B = V(b), len = A.distanceTo(B);
+    const pts = [];
+    for (let i = 0; i <= 6; i++) { const t = -Math.PI / 2 + (i / 6) * (Math.PI / 2); pts.push([Math.max(1e-4, rB * Math.cos(t)), rB * Math.sin(t)]); }
+    for (let i = 1; i < 14; i++) { const t = i / 14; pts.push([(rB + (rA - rB) * t) * (1 + bulge * Math.sin(Math.PI * Math.pow(t, opt.peak || 1))), t * len]); }
+    for (let i = 0; i <= 6; i++) { const t = (i / 6) * (Math.PI / 2); pts.push([Math.max(1e-4, rA * Math.cos(t)), len + rA * Math.sin(t)]); }
+    const m = part(lathe(pts, 28), { a, b, tone: opt.tone });
+    m.position.copy(B);
+    m.quaternion.setFromUnitVectors(Y, A.clone().sub(B).normalize());
+    return m;
+  };
+  const JOINT = 0xe7d6bd; // klouby o odstín tmavší
+  const joint = (p, r) => { const m = part(new THREE.SphereGeometry(r, 24, 16), { a: p, tone: JOINT }); m.position.set(...p); return m; };
+
+  // hrudník jako hrudní koš (širší nahoře, zploštělý), pánev, hlava ve tvaru vejce
+  const chest = part(lathe([[0, 0], [0.07, 0.004], [0.105, 0.03], [0.134, 0.09], [0.156, 0.17], [0.166, 0.245], [0.158, 0.305], [0.128, 0.352], [0.078, 0.374], [0, 0.38]]), { a: [0, 1.6, 0], b: [0, 1.24, 0] });
+  chest.scale.set(1.12, 1, 0.68); chest.position.set(0, 1.225, 0);
+  const pelvis = part(lathe([[0, 0], [0.06, 0.006], [0.1, 0.03], [0.132, 0.08], [0.148, 0.13], [0.142, 0.18], [0.118, 0.215], [0.07, 0.235], [0, 0.24]]), { a: [0, 1.13, 0], b: [0, 0.92, 0] });
+  pelvis.scale.set(1.06, 1, 0.74); pelvis.position.set(0, 0.9, 0);
+  joint([0, 1.2, 0], 0.066);
+  limb([0, 1.7, 0.012], [0, 1.575, 0], 0.036, 0.046, 0.02);
+  const head = part(lathe([[0, 0], [0.048, 0.01], [0.079, 0.045], [0.096, 0.1], [0.1, 0.142], [0.092, 0.19], [0.07, 0.225], [0.036, 0.246], [0, 0.252]]), { a: [0, 1.92, 0.01], b: [0, 1.69, 0.01] });
+  head.scale.set(1, 1, 1.12); head.position.set(0, 1.675, 0.012); head.rotation.x = -0.06;
+  for (const s of [1, -1]) {
+    // ruka: rameno, nadloktí, loket, předloktí, zápěstí, dlaň s palcem
+    joint([0.23 * s, 1.5, 0], 0.052);
+    limb([0.24 * s, 1.475, 0], [0.31 * s, 1.235, -0.02], 0.046, 0.034, 0.12, { peak: 0.8 });
+    joint([0.315 * s, 1.2, -0.02], 0.037);
+    limb([0.32 * s, 1.17, -0.02], [0.35 * s, 0.955, 0.03], 0.036, 0.026, 0.1, { peak: 0.7 });
+    joint([0.352 * s, 0.93, 0.03], 0.027);
+    const hand = part(new THREE.CapsuleGeometry(0.034, 0.06, 6, 16), { a: [0.358 * s, 0.88, 0.035], b: [0.358 * s, 0.81, 0.035] });
+    hand.scale.set(0.58, 1, 1); hand.position.set(0.358 * s, 0.85, 0.035);
+    const thumb = part(new THREE.CapsuleGeometry(0.012, 0.035, 4, 10), { a: [0.352 * s, 0.885, 0.06], b: [0.352 * s, 0.85, 0.075] });
+    thumb.position.set(0.35 * s, 0.868, 0.068); thumb.rotation.x = 0.45;
+    // noha: kyčel, stehno, koleno, lýtko, kotník, chodidlo
+    joint([0.1 * s, 0.95, 0], 0.058);
+    limb([0.1 * s, 0.925, 0], [0.11 * s, 0.565, 0.012], 0.066, 0.048, 0.12, { peak: 0.75 });
+    joint([0.11 * s, 0.53, 0.015], 0.047);
+    limb([0.11 * s, 0.495, 0.012], [0.11 * s, 0.13, -0.02], 0.048, 0.03, 0.16, { peak: 0.55 });
+    joint([0.11 * s, 0.1, -0.02], 0.032);
+    const foot = limb([0.11 * s, 0.05, -0.055], [0.125 * s, 0.036, 0.13], 0.034, 0.026, 0.1);
+    foot.scale.set(1.3, 1, 0.82);
+  }
+  // stojan: soustružený podstavec a kovová tyč zespodu do pánve
+  const base = new THREE.Mesh(lathe([[0, 0], [0.245, 0], [0.258, 0.008], [0.258, 0.026], [0.246, 0.04], [0.21, 0.046], [0.05, 0.05], [0.03, 0.07], [0, 0.07]], 64), woodDark);
+  base.position.set(0, -0.1, 0); base.castShadow = base.receiveShadow = true; fig.add(base);
+  const rod = new THREE.Mesh(new THREE.CylinderGeometry(0.0105, 0.0105, 0.95, 12), metal);
+  rod.position.set(0, 0.42, 0); rod.castShadow = true; fig.add(rod);
+  fig.position.y = 0.06; // chodidla stojí na podstavci, podstavec na zemi
+  scene.add(fig);
+
+  // měkký stín přímo pod podstavcem
+  const sc = document.createElement("canvas"); sc.width = sc.height = 128;
+  const sg = sc.getContext("2d"), gr = sg.createRadialGradient(64, 64, 6, 64, 64, 64);
+  gr.addColorStop(0, "rgba(20,32,46,.32)"); gr.addColorStop(1, "rgba(20,32,46,0)");
+  sg.fillStyle = gr; sg.fillRect(0, 0, 128, 128);
+  const blob = new THREE.Mesh(new THREE.PlaneGeometry(0.8, 0.8), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(sc), transparent: true, depthWrite: false }));
+  blob.rotation.x = -Math.PI / 2; blob.position.y = 0.002; scene.add(blob);
+
+  // zvýraznění dílu u vybraného místa
+  const segDist = (p, a, b) => { const ab = b.clone().sub(a), t = Math.max(0, Math.min(1, p.clone().sub(a).dot(ab) / Math.max(1e-6, ab.lengthSq()))); return a.clone().addScaledVector(ab, t).distanceTo(p); };
+  let hl = new Set();
+  const HL = new THREE.Color(0x1d5fd1), HLC = new THREE.Color(0x7fa6ee);
+  const highlight = (pos) => {
+    if (!pos) { hl = new Set(); return; }
+    const d = parts.map((x) => segDist(pos, x.a, x.b));
+    const min = Math.min(...d);
+    hl = new Set(parts.filter((x, i) => d[i] <= min + 0.03).map((x) => x.mesh));
+  };
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(6, 6), new THREE.ShadowMaterial({ opacity: 0.16 }));
+  floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; scene.add(floor);
+  const key = new THREE.DirectionalLight(0xfff6ea, 2.3);
+  key.position.set(0.7, 5, 1.9); key.castShadow = true;
+  key.shadow.mapSize.set(1024, 1024); key.shadow.radius = 6;
+  Object.assign(key.shadow.camera, { left: -1.2, right: 1.2, top: 2.2, bottom: -0.5, near: 0.5, far: 8 });
+  key.shadow.bias = -0.0004; key.shadow.normalBias = 0.01;
+  const rim = new THREE.DirectionalLight(0xcfe0ff, 1.4); // obrysové světlo zezadu
+  rim.position.set(-2.2, 2.6, -3);
+  scene.add(key, rim, new THREE.HemisphereLight(0xffffff, 0xdfe6ef, 0.55));
+
+  const cam = new THREE.PerspectiveCamera(26, 1, 0.1, 30);
+  const target = new THREE.Vector3(0, 0.9, 0);
+
+  // tlačítka míst
+  const layer = stage.querySelector(".fig-spots");
+  const bubble = box.querySelector(".fig-bubble");
+  const items = [...document.querySelectorAll(".svc-list a[data-target]")];
+  const spots = MISTA.map(([nazev, popis, pos, n, sl], i) => {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "fig-spot";
+    b.setAttribute("aria-label", nazev + (pos[0] > 0.05 ? " vpravo" : pos[0] < -0.05 ? " vlevo" : ""));
+    b.innerHTML = "<span></span>";
+    layer.append(b);
+    b.addEventListener("click", () => pick(i));
+    b.addEventListener("pointerenter", () => b.classList.add("is-hover"));
+    b.addEventListener("pointerleave", () => b.classList.remove("is-hover"));
+    return { b, pos: new THREE.Vector3(...pos), n: new THREE.Vector3(...n).normalize(), nazev, popis, sl };
+  });
+  function pick(i) {
+    const s = spots[i];
+    spots.forEach((x, k) => x.b.setAttribute("aria-pressed", String(k === i)));
+    const sl = s.sl.map((k) => SLUZBY[k]);
+    bubble.innerHTML = `<button type="button" class="fig-x" aria-label="Zavřít">×</button><p class="fig-b-h"></p><p class="fig-b-p"></p><ul></ul>`;
+    bubble.querySelector(".fig-x").addEventListener("click", () => {
+      bubble.innerHTML = "";
+      spots.forEach((x) => x.b.setAttribute("aria-pressed", "false"));
+      items.forEach((a) => a.classList.remove("is-hit"));
+      highlight(null);
+      s.b.focus();
+    });
+    bubble.querySelector(".fig-b-h").textContent = s.nazev;
+    bubble.querySelector(".fig-b-p").textContent = s.popis.charAt(0).toUpperCase() + s.popis.slice(1) + ".";
+    const ul = bubble.querySelector("ul");
+    for (const x of sl) {
+      const li = document.createElement("li");
+      li.innerHTML = `<a href="#/sluzby"></a> <a class="fig-obj" href="#/objednani">Objednat se</a>`;
+      const [a1, a2] = li.querySelectorAll("a");
+      a1.textContent = x.nazev; a1.dataset.target = x.cil; a2.dataset.service = x.obj;
+      ul.append(li);
+    }
+    bubble.hidden = false;
+    items.forEach((a) => a.classList.toggle("is-hit", sl.some((x) => x.cil === a.dataset.target)));
+    box.classList.add("is-touched");
+    highlight(s.pos);
+    // natočit figurínu k vybranému místu
+    goal = Math.atan2(s.n.x, s.n.z) * -1;
+  }
+
+  // otáčení tažením + tlačítka zepředu/zezadu
+  let yaw = 0, goal = 0, drag = null; // na začátku přesně zepředu, ať jsou body symetrické
+  canvas.addEventListener("pointerdown", (e) => { drag = { x: e.clientX, y: yaw }; canvas.setPointerCapture(e.pointerId); box.classList.add("is-touched"); });
+  canvas.addEventListener("pointermove", (e) => { if (drag) goal = yaw = drag.y + (e.clientX - drag.x) * 0.01; });
+  canvas.addEventListener("pointerup", () => (drag = null));
+  canvas.addEventListener("pointercancel", () => (drag = null));
+  box.querySelectorAll("[data-otoc]").forEach((b) => b.addEventListener("click", () => { goal = +b.dataset.otoc * Math.PI / 180; }));
+
+  function resize() {
+    const w = stage.clientWidth, h = stage.clientHeight;
+    if (!w || !h) return;
+    renderer.setSize(w, h, false);
+    cam.aspect = w / h;
+    const fit = 1.32 / Math.tan(THREE.MathUtils.degToRad(cam.fov / 2)) * Math.max(1, 0.62 / cam.aspect);
+    cam.position.set(0, 1.12, fit);
+    cam.lookAt(target);
+    cam.updateProjectionMatrix();
+  }
+  const v = new THREE.Vector3(), nW = new THREE.Vector3(), toCam = new THREE.Vector3();
+  let visible = false, inView = false;
+  function frame() {
+    if (!visible) return;
+    requestAnimationFrame(frame);
+    // nejkratší cestou k cílovému úhlu
+    let d = goal - yaw; d = Math.atan2(Math.sin(d), Math.cos(d));
+    yaw += reduce ? d : d * 0.12;
+    fig.rotation.y = yaw;
+    const now = performance.now() / 1000;
+    if (!reduce) chest.scale.y = 1 + Math.sin(now * 1.6) * 0.008;
+    // vybraný díl zmodrá a jemně pulzuje
+    for (const x of parts) {
+      const on = hl.has(x.mesh);
+      const m = x.mesh.material, u = x.mesh.userData;
+      u.k = (u.k || 0) + ((on ? 0.82 + (reduce ? 0 : Math.sin(now * 4) * 0.12) : 0) - (u.k || 0)) * 0.15;
+      if (u.k < 0.003) u.k = 0;
+      m.color.lerpColors(u.tone, HLC, u.k);
+      m.emissive.copy(HL);
+      m.emissiveIntensity = u.k * 0.35;
+    }
+    fig.updateMatrixWorld();
+    renderer.render(scene, cam);
+    const w = stage.clientWidth, h = stage.clientHeight;
+    for (const s of spots) {
+      v.copy(s.pos).applyMatrix4(fig.matrixWorld);
+      nW.copy(s.n).applyAxisAngle(new THREE.Vector3(0, 1, 0), yaw);
+      toCam.copy(cam.position).sub(v).normalize();
+      const facing = nW.dot(toCam);
+      v.project(cam);
+      s.b.style.transform = `translate(${((v.x + 1) / 2) * w}px, ${((1 - v.y) / 2) * h}px)`;
+      const show = facing > 0.05;
+      s.b.classList.toggle("is-back", !show);
+      s.b.tabIndex = show ? 0 : -1;
+    }
+  }
+  const update = () => {
+    const want = inView && !document.hidden && stage.clientWidth > 0;
+    if (want && !visible) { visible = true; requestAnimationFrame(frame); } else if (!want) visible = false;
+  };
+  new IntersectionObserver(([e]) => { inView = e.isIntersecting; update(); }, { rootMargin: "100px" }).observe(stage);
+  new ResizeObserver(() => { resize(); update(); }).observe(stage);
+  document.addEventListener("visibilitychange", update);
+  resize();
+  box.classList.add("is-ready");
+}
+
+const box = document.querySelector("[data-figurina]");
+if (box) init(box).catch((e) => { console.warn("figurína se nenačetla", e); box.classList.add("is-failed"); });
+
+</script>
+<script id="ukazka-js">
+(() => {
+  let t; const toast = document.createElement("div");
+  toast.className = "ukazka-toast"; toast.setAttribute("role", "status");
+  document.body.appendChild(toast);
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="mailto:"]');
+    if (!a) return;
+    e.preventDefault();
+    toast.textContent = "Tohle je ukázkový web – firma i kontakt jsou smyšlené, nikam se nevolá ani nepíše.";
+    toast.classList.add("is-on"); clearTimeout(t); t = setTimeout(() => toast.classList.remove("is-on"), 3200);
+  }, true);
+  // pevná (fixed) hlavička webu nesmí pruh překrýt: posune se pod něj, dokud je pruh vidět
+  const pruh = document.querySelector(".ukazka-pruh");
+  const head = [...document.querySelectorAll("header")].find((h) => getComputedStyle(h).position === "fixed");
+  if (pruh && head) {
+    const fix = () => { head.style.top = Math.max(0, pruh.offsetHeight - scrollY) + "px"; };
+    addEventListener("scroll", fix, { passive: true }); addEventListener("resize", fix); fix();
+  }
+})();
+</script>
+</body>
+</html>
